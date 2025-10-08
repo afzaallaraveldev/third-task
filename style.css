@@ -1,0 +1,266 @@
+img.logo {
+  height: 50px;
+}
+.hero {
+  background-image: url("/images/hero-bg.jpg");
+  background-size: cover; /* Ensures the image covers the entire area */
+  background-position: center; /* Centers the image within the section */
+  width: 100%; /* Full width of the viewport */
+  height: 78vh; /* Sets height to 88% of the viewport height */
+  background-repeat: no-repeat; /* Prevents the background image from repeating */
+  display: flex; /* Enables flexbox for centering content */
+  align-items: center; /* Centers content vertically within the section */
+  justify-content: center;
+}
+
+.card1:hover i {
+  color: white !important; /* Icon will turn white when the card is hovered */
+}
+.card1:hover {
+  color: white;
+}
+.card1 {
+  position: relative;
+  overflow: hidden;
+  color: black;
+  transition: color 0.4s ease;
+  padding:35px!important;
+}
+
+/* Background overlay */
+.card1::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #0d6efd;
+  transform: translateY(100%);
+  transition: transform 0.4s ease-in-out;
+  z-index: 0;
+}
+
+/* On hover, move overlay from bottom to top */
+.card1:hover::before {
+  transform: translateY(0%);
+}
+
+/* Text should stay above the overlay */
+.card1 * {
+  position: relative;
+  z-index: 1;
+}
+.card2:hover {
+  border-color: #0d6efd !important;
+}
+.card2:hover h2 {
+  color: #0d6efd !important;
+}
+
+.overlay-fluid {
+  background-image: url(images/hero-bg.jpg);
+  height: 80vh;
+  background-color: rgba(0, 0, 0, 0.801); /* semi-transparent black */
+  background-blend-mode: darken; /* blend image with background color */
+  background-size: cover;
+  background-position: center;
+  color: white !important;
+}
+
+/* team card member css */
+.team-card {
+  position: relative;
+  overflow: hidden;
+}
+.social-icons {
+  position: absolute;
+  top: 73%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  width: 100%;
+  padding: 10px 0;
+  background-color: #e2e3e5;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.team-card:hover .social-icons {
+  opacity: 1;
+}
+
+/* footer */
+.icons a:hover {
+  color: #0d6efd;
+  transition: 0.3s;
+  border-color: #0d6efd !important;
+}
+
+/* ✅ Diagonal Corner Ribbon */
+.ribbon-wrapper {
+  width: 80px;
+  height: 100px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  overflow: hidden;
+}
+
+.ribbon {
+  transform: rotate(45deg);
+  position: absolute;
+  width: 130px;
+  top: 10px;
+  right: -40px;
+}
+
+/* FAQ css */
+.d-block:hover {
+  color: #0d6efd !important;
+}
+.d-block:focus {
+  color: aliceblue !important;
+  background-color: #0d6efd !important;
+  border-color: #0d6efd !important;
+}
+.d-block {
+  color: black !important;
+  background-color: white !important;
+}
+/* css start for navbar scroll fixed */
+/* Smooth transition for header hiding */
+header {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  will-change: transform, opacity;
+}
+
+/* When header needs to hide */
+.hide-header {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+nav.navbar {
+  transition: all 0.4s ease;
+}
+/* Optional shadow for fixed navbar */
+nav.navbar.fixed-top.navbar-shadow {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  z-index: 1030;
+}
+/* When navbar fixed */
+/* nav.navbar.fixed-top {
+  position: fixed;
+  top: 0;
+  left:0px;
+  right: 0;
+  z-index: 1030;
+  background-color: white; 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+} */
+
+/* Padding to body when navbar fixed so content na hide ho */
+body.navbar-fixed-padding {
+  padding-top: 70px; /* adjust navbar height */
+}
+/* css end for navbar scroll fixed */
+
+/* contact session css */
+.contact1:hover i {
+  height: 30px;
+  width: 30px;
+  background-color: #0d6efd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  transition: 0.00003s;
+  padding: 25px;
+  color: aliceblue !important;
+}
+.contact2:hover i {
+  height: 30px;
+  width: 30px;
+  background-color: #0d6efd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  transition: 0.0000009s;
+  padding: 25px;
+  color: aliceblue !important;
+}
+.contact3:hover i {
+  height: 30px;
+  width: 30px;
+  background-color: #0d6efd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  transition: 0.00003s;
+  padding: 25px;
+  color: aliceblue !important;
+}
+/* crasole slider css */
+.carousel-indicators [data-bs-target] {
+  width: 12px !important;
+  height: 12px !important;
+  border-radius: 50% !important;
+  background-color: black !important;
+}
+
+.carousel-indicators .active {
+  background-color: white !important;
+}
+
+
+
+
+.owl-carousel .item {
+  padding: 10px; /* space between items */
+  text-align: center;
+}
+
+.owl-carousel .item img {
+  max-width: 100px;  /* adjust size */
+  height: auto;
+  display: inline-block;
+  object-fit: contain;
+}
+.owl-dots{
+  display: none !important;
+}
+@media screen and (max-width:571px) {
+  .card{
+  padding:10px!important;
+  }
+   .owl-carousel .item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
